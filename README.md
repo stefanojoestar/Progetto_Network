@@ -8,7 +8,7 @@
 
 \*\*Famiglia:\*\* A — Docker Compose multi-container  
 
-\*\*Repo:\*\* https://github.com/<TUO-UTENTE>/nv-progettino-A2-dottavi
+\*\*Repo:\*\* https://github.com/stefanojoestar/Progetto_Network
 
 
 
@@ -453,18 +453,3 @@ PostgreSQL Docker Official Image documentation
 Flask documentation
 
 Materiali del corso di Network Virtualization and Softwarization
-
-
-
-Poi cambia solo questa riga:
-
-
-
-```markdown
-
-\*\*Repo:\*\* https://github.com/<TUO-UTENTE>/nv-progettino-A2-dottavi
-
-
-
-con il tuo username GitHub vero.
-
